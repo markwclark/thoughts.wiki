@@ -1,3 +1,3 @@
-GTM
-Product-Market Fit
-Growth
+# GTM
+# Product-Market Fit
+# Growth
